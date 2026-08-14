@@ -1,0 +1,16 @@
+# Compiled binaries
+server
+producer
+consumer
+*.o
+*.out
+
+# CLion / CMake
+cmake-build-*/
+.idea/
+CMakeFiles/
+CMakeCache.txt
+
+# OS files
+.DS_Store
+Thumbs.db
